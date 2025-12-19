@@ -1,0 +1,245 @@
+🔹 1. Difference between Git and GitHub?
+
+Answer:
+
+Git is a distributed version control system.
+
+GitHub is a cloud-based platform to host Git repositories and collaborate.
+
+🔹 2. How does Git work internally?
+
+Answer:
+Git stores data as snapshots, not file differences.
+Objects used:
+
+Blob (file content)
+
+Tree (directory)
+
+Commit (metadata)
+
+Tag
+
+🔹 3. What is a commit?
+
+Answer:
+A commit is a snapshot of the repository at a specific point in time with author and message.
+
+🔹 4. What is HEAD in Git?
+
+Answer:
+HEAD points to the current branch reference and latest commit.
+
+🔹 5. Git merge vs rebase?
+Merge	Rebase
+Preserves history	Rewrites history
+Safe for shared branches	Avoid on shared branches
+Creates merge commit	Linear history
+🔹 6. What is a detached HEAD?
+
+Answer:
+Occurs when HEAD points directly to a commit instead of a branch.
+
+🔹 7. How do you resolve merge conflicts?
+
+Answer:
+
+Identify conflict files
+
+Manually fix conflicts
+
+git add <file>
+
+git commit
+
+🔹 8. Difference between git fetch and git pull?
+
+Answer:
+
+git fetch → downloads changes
+
+git pull → fetch + merge/rebase
+
+🔹 9. How do you revert a commit?
+
+Answer:
+
+git revert <commit-id>
+
+
+Creates a new commit that undoes changes.
+
+🔹 10. How do you reset a commit?
+
+Answer:
+
+git reset --soft|--mixed|--hard <commit-id>
+
+🔹 11. Difference between reset and revert?
+Reset	Revert
+Rewrites history	Safe for public repo
+Removes commits	Adds reverse commit
+🔹 12. What is cherry-pick?
+
+Answer:
+Apply a specific commit from one branch to another.
+
+git cherry-pick <commit-id>
+
+🔹 13. What is a Git tag?
+
+Answer:
+Tags mark specific points in history, commonly used for releases.
+
+🔹 14. Lightweight vs Annotated tags?
+Lightweight	Annotated
+Pointer	Full object
+No metadata	Includes message, author
+🔹 15. What branching strategies have you used?
+
+Answer:
+
+Git Flow
+
+Trunk-based development
+
+Feature branching
+
+🔹 16. Explain Git Flow
+
+Answer:
+Main branches:
+
+main/master
+
+develop
+Supporting:
+
+feature
+
+release
+
+hotfix
+
+🔹 17. How do you handle hotfix in production?
+
+Answer:
+Create hotfix branch from main → fix → merge into main & develop → tag release.
+
+🔹 18. What is .gitignore?
+
+Answer:
+Specifies files Git should not track (logs, builds, secrets).
+
+🔹 19. How do you remove a file already committed but keep it locally?
+git rm --cached file.txt
+
+🔹 20. How do you undo last commit but keep changes?
+git reset --soft HEAD~1
+
+🔹 21. What is rebase interactive?
+git rebase -i HEAD~5
+
+
+Used to squash, edit, or reorder commits.
+
+🔹 22. How do you squash commits?
+
+Answer:
+Use interactive rebase and squash commits before merging.
+
+🔹 23. Git stash – use cases?
+
+Answer:
+Temporarily save uncommitted changes.
+
+git stash
+git stash pop
+
+🔹 24. How do you delete a branch?
+git branch -d branch-name
+git push origin --delete branch-name
+
+🔹 25. How do you protect branches in GitHub?
+
+Answer:
+
+Require pull requests
+
+Require approvals
+
+Restrict force push
+
+Enable status checks
+
+🔹 26. How does GitHub Actions work?
+
+Answer:
+CI/CD tool triggered by events like push, PR, schedule.
+
+🔹 27. Difference between fork and clone?
+Fork	Clone
+Copy repo to own account	Copy to local system
+Used for open source	Used for development
+🔹 28. How do you manage secrets in GitHub?
+
+Answer:
+Using GitHub Secrets (Actions) or external secret managers.
+
+🔹 29. How do you rollback a bad commit in production?
+
+Answer:
+
+Revert commit
+
+Redeploy
+
+Tag stable release
+
+🔹 30. Common Git mistakes you have handled?
+
+Answer:
+
+Accidental commits to main
+
+Force push issues
+
+Merge conflicts
+
+Lost commits (reflog recovery)
+
+🔹 31. What is git reflog?
+
+Answer:
+Tracks changes to HEAD and helps recover lost commits.
+
+🔹 32. How do you recover a deleted commit?
+git reflog
+git checkout <commit-id>
+
+🔹 33. GitHub PR best practices?
+
+Answer:
+
+Small PRs
+
+Clear description
+
+Mandatory reviews
+
+Automated checks
+
+🔹 34. How do you handle large repositories?
+
+Answer:
+
+Git LFS
+
+Shallow clone
+
+Clean history
+
+🔹 35. Why Git is preferred in DevOps?
+
+Answer:
+Because it enables automation, collaboration, traceability, and CI/CD integration.
